@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Love ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #98ff98;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    h1 {
+      font-size: 3em;
+      color: #d63384;
+      text-shadow: 2px 2px 5px black;
+      animation: glow 2s infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow: 2px 2px 5px black; }
+      to { text-shadow: 2px 2px 20px red; }
+    }
+    a {
+      margin-top: 20px;
+      font-size: 1.2em;
+      color: #d63384;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>I Love You So Much ❤️</h1>
+  <audio id="loveSong" autoplay loop>
+    <source src="C:\Users\User\OneDrive\Desktop\love\music.mp3.mp3" type="audio/mpeg">
+  </audio>
+  <a href="page3.html">Next Surprise ➡️</a>
+  <script>
+    const audio = document.getElementById("loveSong");
+    audio.play().catch(() => {
+      audio.muted = true;
+      audio.play().then(() => {
+        setTimeout(() => { audio.muted = false; }, 1000);
+      });
+    });
+  </script>
+</body>
+</html>
